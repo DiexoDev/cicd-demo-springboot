@@ -2,9 +2,9 @@ name: CI - Spring Boot Pipeline
 
 on:
   push:
-  branches: [ main, develop ]
+    branches: [ main, develop ]
   pull_request:
-  branches: [ main ]
+    branches: [ main ]
 
 jobs:
   build-and-test:
